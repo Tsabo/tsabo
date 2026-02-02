@@ -5,8 +5,11 @@ Senior software architect and engineer focused on scalable, high-performance sys
 I design and build enterprise-grade systems with an emphasis on modularity, observability, and long-term maintainability. I have 20+ years of building access-control and enterprise platforms and ~30 years of professional experience across software and networking. I enjoy solving complicated systems problems while keeping tools intuitive for other engineers.
 
 ## 🏢 Work & Organizations
-- Current: Senior Software Engineer at GM Financial
-- Previous: Chief Software Architect at Acre Security (Open Options), Senior Engineer at Mouri Tech
+- Current: Senior Backend Engineer at SwiftConnect
+- Previous:
+  - Senior Software Engineer at GM Financial
+  - Chief Software Architect at Acre Security (Open Options)
+  - Senior Engineer at Mouri Tech
 - Company Repos: Brownie LLC GitHub — used for production-grade and client-facing projects
 
 ## 🌐 Links & Contact
